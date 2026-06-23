@@ -167,21 +167,3 @@ Un usuario autenticado puede enviar dinero a otro usuario registrado mediante su
 
 ---
 
-# 🧪 Técnicas de Testing aplicadas
-
-- Partición de equivalencia
-- Análisis de valores límite
-- Casos negativos
-- Validación de reglas de negocio
-- Testing de integración (usuario a usuario)
-
----
-
-# 🧾 Tipos de testing
-
-- Functional Testing
-- Negative Testing
-- Boundary Testing
-- Integration Testing
-- Data Integrity Testing
-- UI Validation Testing
